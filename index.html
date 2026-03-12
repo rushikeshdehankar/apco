@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Generate verified B2B leads and automate outreach with LeadFlow AI. Built for software providers that want predictable pipeline growth."
+    />
+    <title>LeadFlow AI — Verified B2B Leads & Sales Automation</title>
+    <style>
+      :root {
+        --bg: #f5f5f7;
+        --surface: #ffffff;
+        --surface-alt: #fbfbfd;
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+        --primary: #0071e3;
+        --border: #d2d2d7;
+        --success: #1d7a34;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.45;
+      }
+
+      .container {
+        max-width: 1160px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      .topbar {
+        padding: 20px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .brand {
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .top-link {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.94rem;
+      }
+
+      .section {
+        margin-bottom: 24px;
+      }
+
+      .hero {
+        padding: 56px 0 72px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        color: var(--primary);
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin: 0;
+      }
+
+      h1 {
+        margin: 12px auto 20px;
+        max-width: 940px;
+        font-size: clamp(2rem, 5vw, 4.2rem);
+        line-height: 1.04;
+        letter-spacing: -0.03em;
+      }
+
+      .subhead {
+        max-width: 780px;
+        margin: 0 auto;
+        font-size: clamp(1rem, 1.6vw, 1.3rem);
+        color: var(--muted);
+      }
+
+      .cta-row {
+        margin-top: 34px;
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .button {
+        border: 1px solid transparent;
+        border-radius: 999px;
+        padding: 12px 22px;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1rem;
+        transition: all 0.2s ease;
+        display: inline-block;
+      }
+
+      .button.primary {
+        background: var(--primary);
+        color: #fff;
+      }
+
+      .button.primary:hover {
+        background: #0065cc;
+      }
+
+      .button.secondary {
+        border-color: var(--border);
+        color: var(--text);
+        background: var(--surface);
+      }
+
+      .button.secondary:hover {
+        border-color: #b9b9bf;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-top: 32px;
+      }
+
+      .stat {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        border-radius: 20px;
+        padding: 20px;
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 1.6rem;
+        letter-spacing: -0.02em;
+      }
+
+      .stat span {
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      .section-title {
+        font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+        letter-spacing: -0.02em;
+        margin: 0 0 10px;
+      }
+
+      .section-copy {
+        max-width: 760px;
+        color: var(--muted);
+        margin: 0;
+      }
+
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 16px;
+        margin: 24px 0 56px;
+      }
+
+      .card {
+        grid-column: span 4;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 26px;
+      }
+
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+        letter-spacing: -0.01em;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .proof {
+        border: 1px solid var(--border);
+        border-radius: 26px;
+        background: linear-gradient(180deg, #fff, #f8f8fb);
+        padding: clamp(28px, 4vw, 48px);
+        margin: 8px 0 56px;
+      }
+
+      .logo-row {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 12px;
+        margin-top: 18px;
+      }
+
+      .logo-pill {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 10px;
+        text-align: center;
+        color: #4d4d50;
+        font-weight: 500;
+        background: #fff;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 16px;
+        margin: 0 0 56px;
+      }
+
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 26px;
+      }
+
+      .list {
+        margin: 16px 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 10px;
+      }
+
+      .list li {
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        background: var(--surface-alt);
+        padding: 12px 14px;
+      }
+
+      .list li strong {
+        color: var(--text);
+      }
+
+      .list li span {
+        color: var(--muted);
+      }
+
+      .check {
+        color: var(--success);
+        margin-right: 6px;
+      }
+
+      form {
+        display: grid;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      label {
+        font-size: 0.9rem;
+        color: #4d4d50;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 11px 12px;
+        background: #fff;
+        font: inherit;
+      }
+
+      .fine {
+        color: var(--muted);
+        font-size: 0.84rem;
+        margin-top: 8px;
+      }
+
+      .faq {
+        margin: 0 0 54px;
+      }
+
+      .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .faq-item {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 18px;
+      }
+
+      .faq-item h4 {
+        margin: 0 0 7px;
+        font-size: 1rem;
+      }
+
+      .faq-item p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      footer {
+        color: var(--muted);
+        text-align: center;
+        padding: 28px 0 42px;
+        font-size: 0.92rem;
+      }
+
+      @media (max-width: 980px) {
+        .card {
+          grid-column: span 6;
+        }
+
+        .two-col {
+          grid-template-columns: 1fr;
+        }
+
+        .logo-row {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      @media (max-width: 640px) {
+        .hero {
+          padding-top: 28px;
+        }
+
+        .stats {
+          grid-template-columns: 1fr;
+        }
+
+        .card {
+          grid-column: span 12;
+        }
+
+        .faq-grid,
+        .logo-row {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="container topbar">
+      <div class="brand">LeadFlow AI</div>
+      <a class="top-link" href="#faq">FAQ</a>
+    </header>
+
+    <main class="container">
+      <section class="hero section" id="top">
+        <p class="eyebrow">B2B Pipeline, Reengineered</p>
+        <h1>Get verified leads on autopilot and let your sales team focus on closing.</h1>
+        <p class="subhead">
+          Built for B2B software service companies, LeadFlow AI combines Apollo-style prospecting,
+          real-time contact verification, and multi-step automation to generate qualified meetings
+          every week.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#lead-form">Start Free Trial</a>
+          <a class="button secondary" href="#lead-form">Book a Demo</a>
+        </div>
+
+        <div class="stats" aria-label="Performance highlights">
+          <div class="stat"><strong>95%+</strong><span>email validity accuracy</span></div>
+          <div class="stat"><strong>3x</strong><span>faster outbound execution</span></div>
+          <div class="stat"><strong>42%</strong><span>average reply-rate lift</span></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Everything your revenue team needs in one platform</h2>
+        <p class="section-copy">
+          Discover ideal accounts, enrich verified contacts, and trigger personalized outreach
+          sequences across email, calls, and LinkedIn without juggling five different tools.
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Verified Lead Intelligence</h3>
+            <p>
+              Identify decision makers with direct dials and validated business emails, scored by
+              confidence before your reps ever hit send.
+            </p>
+          </article>
+          <article class="card">
+            <h3>AI Prospect Scoring</h3>
+            <p>
+              Prioritize your pipeline with intent, firmographic fit, and engagement signals so the
+              best opportunities get action first.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Multichannel Sequences</h3>
+            <p>
+              Launch personalized outreach and follow-ups automatically while assigning call and
+              LinkedIn tasks to the right SDR at the right time.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="proof section">
+        <h2 class="section-title">Trusted by growth-focused B2B teams</h2>
+        <p class="section-copy">
+          Teams use LeadFlow AI to replace spreadsheet prospecting with repeatable, data-backed
+          pipeline generation.
+        </p>
+        <div class="logo-row" aria-label="Customer logos">
+          <div class="logo-pill">VertexCloud</div>
+          <div class="logo-pill">NovaStack</div>
+          <div class="logo-pill">ScaleGrid</div>
+          <div class="logo-pill">CodePilot</div>
+          <div class="logo-pill">OrbitSuite</div>
+        </div>
+      </section>
+
+      <section class="two-col section">
+        <article class="panel">
+          <h2 class="section-title">How LeadFlow AI drives results</h2>
+          <p class="section-copy">
+            From list-building to booked call, your GTM workflow stays in sync and visible.
+          </p>
+          <ul class="list">
+            <li>
+              <strong><span class="check">✓</span>Define your ICP:</strong>
+              <span>filter by industry, employee range, tech stack, and geography.</span>
+            </li>
+            <li>
+              <strong><span class="check">✓</span>Verify contacts instantly:</strong>
+              <span>remove risky emails and improve deliverability from day one.</span>
+            </li>
+            <li>
+              <strong><span class="check">✓</span>Automate personalized outreach:</strong>
+              <span>AI drafts first lines and follow-ups tailored to each account.</span>
+            </li>
+            <li>
+              <strong><span class="check">✓</span>Sync with CRM:</strong>
+              <span>push leads, activities, and pipeline updates to HubSpot/Salesforce.</span>
+            </li>
+            <li>
+              <strong><span class="check">✓</span>Track revenue impact:</strong>
+              <span>monitor conversion rates, meetings booked, and campaign ROI.</span>
+            </li>
+          </ul>
+        </article>
+
+        <aside class="panel" id="lead-form" aria-label="Lead capture form">
+          <h2 class="section-title">Request your growth plan</h2>
+          <p class="section-copy">
+            Tell us about your sales motion and get a tailored pipeline automation strategy.
+          </p>
+          <form action="#" method="post">
+            <div>
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div>
+              <label for="company">Company name</label>
+              <input id="company" name="company" type="text" required />
+            </div>
+            <div>
+              <label for="size">Company size</label>
+              <select id="size" name="size">
+                <option>1-10</option>
+                <option>11-50</option>
+                <option>51-200</option>
+                <option>201-1000</option>
+                <option>1000+</option>
+              </select>
+            </div>
+            <div>
+              <label for="goal">Top sales goal</label>
+              <textarea id="goal" name="goal" rows="3" placeholder="e.g., book 30 SQLs per month"></textarea>
+            </div>
+            <button class="button primary" type="submit">Get My Demo</button>
+          </form>
+          <p class="fine">No spam. Just one strategy call and a clear action plan.</p>
+        </aside>
+      </section>
+
+      <section class="faq section" id="faq">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-grid">
+          <article class="faq-item">
+            <h4>Is this only for large sales teams?</h4>
+            <p>
+              No. LeadFlow AI works for founder-led sales, SDR teams, and full revenue orgs with
+              territory-based workflows.
+            </p>
+          </article>
+          <article class="faq-item">
+            <h4>How quickly can we launch?</h4>
+            <p>Most teams launch their first verified outreach sequence in less than 48 hours.</p>
+          </article>
+          <article class="faq-item">
+            <h4>Which CRMs are supported?</h4>
+            <p>Native sync is available for HubSpot, Salesforce, and Pipedrive.</p>
+          </article>
+          <article class="faq-item">
+            <h4>Can we enrich existing lead lists?</h4>
+            <p>Yes. Upload current lists to verify, enrich, score, and re-sequence at scale.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      Built for modern B2B software providers that want predictable pipeline growth.
+    </footer>
+  </body>
+</html>
